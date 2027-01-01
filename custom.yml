@@ -2,7 +2,7 @@ feeds:
   - name: kenzok8_packages
     uri: https://github.com/kenzok8/openwrt-packages.git
     branch: master
-    revision: 9028c583601ad9fe6c03df5ba79768b5ed05992b
+    revision: b88b94a12dcb0260228a8dbf8d1221c071385a2b
   - name: immortalwrt_luci
     uri: https://github.com/immortalwrt/luci.git
     branch: openwrt-21.02
@@ -10,7 +10,7 @@ feeds:
   - name: small_package
     uri: https://github.com/kenzok8/small-package.git
     branch: main
-    revision: b56857530d6cc5d38294e8d307fba79d97e99003
+    revision: ff3e3719443c5e73c8c6c8537c018846facc8e6f
 packages:
   - luci-theme-argon
   - luci-app-argon-config
